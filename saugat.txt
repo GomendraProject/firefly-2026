@@ -1,0 +1,4 @@
+Semester: I
+Section: A
+Name: SAUGAT SHRESTHA
+Git knowledge: A,B,C,D
