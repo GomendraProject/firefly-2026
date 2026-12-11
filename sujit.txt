@@ -1,4 +1,4 @@
-semester : 1
+Semester : I
 Section: A
-Name: sujit subedi
-git knowledge : beginer
+Name: Sujit Subedi
+Git Knowledge : Beginer
