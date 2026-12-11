@@ -1,0 +1,4 @@
+Semester:I
+Section:A
+Name:Saugat khanal
+Git knowledge:A
