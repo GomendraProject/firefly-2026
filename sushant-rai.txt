@@ -2,4 +2,4 @@ Sushant Rai
 Semester: I
 Section: A
 Name: Sushant Rai
-Git Knowledge: abcdefghijklmnopqrstuvwxyz
+Git Knowledge: Beginner
