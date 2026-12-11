@@ -1,4 +1,4 @@
-Semester:1
-Section :A
+Semester: 1
+Section: A
 Name: Darpan luitel
 Git knowledge: learning
