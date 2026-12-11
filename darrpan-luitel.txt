@@ -1,4 +1,4 @@
-semester:1
-section :A
-Name:Darpan luitel
-git knowledge:learning
+Semester:1
+Section :A
+Name: Darpan luitel
+Git knowledge: learning
