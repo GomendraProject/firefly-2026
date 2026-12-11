@@ -1,0 +1,4 @@
+Semester: I
+Section: A
+Name: Niyaha Rai
+Git knowledge: A
