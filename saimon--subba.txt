@@ -1,0 +1,5 @@
+CONTENT:
+        Semester:5
+        section:A
+        Name:Saimon subba
+        Git knowledge:A
