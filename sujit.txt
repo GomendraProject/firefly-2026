@@ -1,0 +1,4 @@
+semester : 1
+Section: A
+Name: sujit subedi
+git knowledge : beginer
